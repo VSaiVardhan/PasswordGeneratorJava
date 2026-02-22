@@ -1,0 +1,14 @@
+# Ignore compiled Java files
+*.class
+*.jar
+*.log
+
+# IDE folders
+.idea/
+.vscode/
+
+# Output folder
+out/
+
+# Password files 
+passwords/
